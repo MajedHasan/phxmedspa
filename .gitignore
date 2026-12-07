@@ -1,0 +1,11 @@
+/.next
+/.venv
+/audit-raw
+/docs-images
+/node_modules
+/project-docs
+/.env
+/.next.zip
+/.vscode
+/.idea
+/.DS_Store

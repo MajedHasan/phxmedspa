@@ -1,0 +1,31 @@
+{
+  "name": "phoenix-medspa-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium redesign concept for Phoenix Medspa — Phoenix & Mesa, Arizona",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.1",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.16.11",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  }
+}

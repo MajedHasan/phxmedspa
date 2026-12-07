@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Form submission</title>
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <!--
+      Netlify Forms registration file.
+      Netlify detects the form below at deploy time; the React inquiry form
+      posts to this path with Content-Type application/x-www-form-urlencoded.
+    -->
+    <form name="inquiry" data-netlify="true" netlify-honeypot="company" hidden>
+      <input type="hidden" name="form-name" value="inquiry" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="location" />
+      <input type="text" name="treatment" />
+      <textarea name="message"></textarea>
+      <input type="text" name="consent" />
+      <input type="text" name="company" />
+    </form>
+    <p>Thank you. Your enquiry has been received.</p>
+  </body>
+</html>
